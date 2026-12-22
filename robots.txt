@@ -1,0 +1,7 @@
+# robots.txt — LedgerCraft Studio · 택스렛저랩 free tools
+# Live at https://gwakminsun.github.io/ledgercraft-tools/ (GitHub Pages)
+
+User-agent: *
+Allow: /
+
+Sitemap: https://gwakminsun.github.io/ledgercraft-tools/sitemap.xml
