@@ -1,0 +1,1082 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Freelance True Hourly Rate Calculator (2027) | True Rate OS</title>
+<meta name="description" content="Free freelance hourly rate calculator for 2027: work backward from take-home pay with US self-employment tax, income tax, overhead, and billable hours.">
+<meta name="robots" content="index, follow">
+<!-- Unified free-tools site bundle · LedgerCraft Studio. Deployed at https://gwakminsun.github.io/ledgercraft-tools/true-rate/ (GitHub Pages). -->
+<link rel="canonical" href="https://gwakminsun.github.io/ledgercraft-tools/true-rate/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LedgerCraft Studio · True Rate OS">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free Freelance True Hourly Rate Calculator (2027) | True Rate OS">
+<meta property="og:description" content="Find the hourly rate you must charge to hit your take-home pay goal — after US self-employment tax (15.3% on 92.35% of profit), income tax, overhead, and real billable hours.">
+<meta property="og:url" content="https://gwakminsun.github.io/ledgercraft-tools/true-rate/">
+<meta property="og:image" content="https://gwakminsun.github.io/ledgercraft-tools/true-rate/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Free Freelance True Hourly Rate Calculator (2027) — free, no signup, runs in your browser">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Freelance True Hourly Rate Calculator (2027)">
+<meta name="twitter:description" content="Work backward from your take-home goal with US self-employment tax, effective income tax, overhead, and real billable hours.">
+<meta name="twitter:image" content="https://gwakminsun.github.io/ledgercraft-tools/true-rate/og-image.png">
+<meta name="twitter:image:alt" content="Free Freelance True Hourly Rate Calculator (2027)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234F46E5'/%3E%3Cpath d='M16 46V32M32 46V16M48 46V26' stroke='%23fff' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://gwakminsun.github.io/ledgercraft-tools/true-rate/#app",
+      "name": "Free Freelance True Hourly Rate Calculator (2027)",
+      "url": "https://gwakminsun.github.io/ledgercraft-tools/true-rate/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any modern web browser",
+      "publisher": { "@type": "Organization", "name": "LedgerCraft Studio", "alternateName": "택스렛저랩", "url": "https://gwakminsun.github.io/ledgercraft-tools/" },
+      "browserRequirements": "Requires JavaScript (runs locally in the browser; no account or network required after load)",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Free freelance hourly rate calculator that works backward from take-home pay, including US self-employment tax (15.3% on 92.35% of net profit), effective federal and state income tax, business overhead, weeks off, and realistic billable hours.",
+      "featureList": [
+        "True minimum hourly rate from target annual take-home pay",
+        "US self-employment tax (15.3% on 92.35% of net profit)",
+        "Configurable effective federal and state income tax rates",
+        "Annual business overhead, weeks off, and billable hours per week",
+        "Floor, Target, and Anchor quote bands with hourly and day rates"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gwakminsun.github.io/ledgercraft-tools/" },
+        { "@type": "ListItem", "position": 2, "name": "Free Freelance True Hourly Rate Calculator", "item": "https://gwakminsun.github.io/ledgercraft-tools/true-rate/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I calculate my true hourly rate as a freelancer?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Add up the take-home pay you want and the taxes and business overhead you must cover to earn it, then divide that annual revenue goal by the number of hours you can actually bill in a year. Real billable hours equal billable hours per week multiplied by the weeks you actually work after vacation, holidays, and sick time." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this calculator include US self-employment tax?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. It estimates self-employment tax at 15.3% of 92.35% of your net profit — 12.4% Social Security up to the Social Security wage base plus 2.9% Medicare — and then applies half of that tax as a deduction before estimating federal and state income tax at the effective rates you enter." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between billable and non-billable hours?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Billable hours are the hours you can invoice to clients. Non-billable hours are admin, sales calls, proposals, invoicing, bookkeeping, and learning. This free calculator assumes non-billable time is zero because it asks only for billable hours per week; the paid True Rate & Profit OS lets you enter non-billable hours separately and shows your effective rate across all working hours." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many billable hours per week should a freelancer use?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Most freelancers can realistically bill 20 to 30 hours in a 40-hour week once sales, admin, and learning are counted. Enter a number you have actually achieved in a normal week rather than the maximum you hope to work." }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I live outside the United States?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The revenue math works in any currency: set the Federal and State effective tax rates to the total rate you expect to pay (set one to 0% and put your combined rate in the other) and replace the self-employment tax with your own country's contribution rate. The built-in 15.3% self-employment tax is modeled on US federal rules." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my true hourly rate higher than my salary divided by 2,000?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Dividing a salary by 2,000 hours assumes 40 billable hours a week for 50 weeks, ignores taxes the employer would normally share, ignores business overhead, and counts no vacation. Counting only realistic billable hours and grossing up for self-employment tax, income tax, and overhead typically produces a rate 2 to 3 times the salary-based number." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this calculator really free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes — no signup and no email required. If you want the full system for quoting, tracking project margins, managing invoices and tax reserves, and printing quotes and invoices, True Rate & Profit OS is a $29 one-time download that includes a web app, an Excel workbook, and a Quick Start Guide." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+/* Free Freelance True Hourly Rate Calculator — standalone, zero external dependencies */
+:root {
+  color-scheme: light;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --bg: #f6f7f9; --surface: #ffffff; --surface-2: #f9fafb; --surface-3: #f1f3f6;
+  --border: #e5e7eb; --border-strong: #d3d7de;
+  --text: #111318; --text-2: #4b5565; --text-3: #7a8494;
+  --accent: #4f46e5; --accent-hover: #4338ca; --accent-soft: #eef0ff; --accent-border: #c7cbff;
+  --ink: #0f1222; --ink-text: #eef1ff; --ink-muted: #9aa3c7;
+  --good: #0e7d57; --good-bg: #e6f5ee;
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-md: 0 10px 30px -10px rgba(16, 24, 40, 0.16), 0 2px 6px rgba(16, 24, 40, 0.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #0a0c11; --surface: #11141b; --surface-2: #151922; --surface-3: #1b202b;
+    --border: #222836; --border-strong: #313a4c;
+    --text: #eef1f6; --text-2: #a5aebf; --text-3: #6f7b90;
+    --accent: #818cf8; --accent-hover: #9aa3ff; --accent-soft: rgba(129, 140, 248, 0.13); --accent-border: rgba(129, 140, 248, 0.35);
+    --good: #4ade9f; --good-bg: rgba(74, 222, 159, 0.11);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 12px 34px -12px rgba(0, 0, 0, 0.55);
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--font); font-size: 16px; line-height: 1.6; color: var(--text); background: var(--bg); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; }
+a { color: var(--accent); }
+button, input { font-family: inherit; font-size: inherit; }
+.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+.num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1; }
+
+/* header */
+.top { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+.top-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 62px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; letter-spacing: -0.01em; color: var(--text); text-decoration: none; }
+.mark { width: 32px; height: 32px; border-radius: 9px; background: var(--accent); color: #fff; display: inline-flex; align-items: center; justify-content: center; }
+.top-nav { display: flex; align-items: center; gap: 22px; font-size: 14px; font-weight: 600; }
+.top-nav a { color: var(--text-2); text-decoration: none; }
+.top-nav a:hover { color: var(--text); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 18px; border-radius: 10px; font-weight: 700; font-size: 14.5px; text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: background .12s ease, transform .05s ease; }
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-hover); }
+.btn-ghost { background: var(--surface); border-color: var(--border-strong); color: var(--text); }
+.btn-ghost:hover { background: var(--surface-3); }
+.btn-sm { height: 38px; padding: 0 14px; font-size: 13.5px; border-radius: 9px; }
+
+/* hero */
+.hero { padding: 52px 0 12px; }
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 750; max-width: 880px; }
+.hero p.lead { font-size: 17px; line-height: 1.6; color: var(--text-2); max-width: 780px; margin-top: 16px; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 18px; font-size: 13px; color: var(--text-3); font-weight: 600; }
+.hero-meta span { display: inline-flex; align-items: center; gap: 6px; }
+.dot { width: 6px; height: 6px; border-radius: 50%; background: var(--good); display: inline-block; }
+
+/* calculator */
+.calc { margin-top: 26px; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow-md); overflow: hidden; }
+.calc-grid { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); }
+.calc-inputs { padding: 26px 26px 24px; border-right: 1px solid var(--border); }
+.calc-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+.calc-title { font-size: 15px; font-weight: 700; letter-spacing: -0.01em; }
+.calc-reset { border: 0; background: none; color: var(--accent); font-weight: 650; font-size: 13px; cursor: pointer; padding: 2px 0; text-decoration: underline; text-underline-offset: 2px; }
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 14px; }
+.field { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-size: 12.5px; font-weight: 650; color: var(--text-2); }
+.field .hint { font-size: 11.5px; color: var(--text-3); line-height: 1.35; }
+.input-wrap { position: relative; display: flex; align-items: center; }
+.input-wrap .affix { position: absolute; font-size: 14px; color: var(--text-3); pointer-events: none; }
+.input-wrap .pre { left: 12px; } .input-wrap .post { right: 12px; }
+.input-wrap input { width: 100%; height: 44px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--surface); color: var(--text); padding: 0 12px; font-size: 15.5px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.input-wrap.has-post input { padding-right: 32px; }
+.input-wrap.is-pre input { padding-left: 28px; }
+input.plain { width: 100%; height: 44px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--surface); color: var(--text); padding: 0 12px; font-size: 15.5px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.input-wrap input:focus, input.plain:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent); }
+.calc-inputs .note { margin-top: 14px; font-size: 12px; color: var(--text-3); line-height: 1.5; }
+
+.calc-results { padding: 26px 28px 26px; background: var(--surface); }
+.result-hero { background: var(--ink); color: var(--ink-text); border-radius: 14px; padding: 22px 24px; position: relative; overflow: hidden; }
+.result-hero::after { content: ""; position: absolute; right: -70px; top: -70px; width: 210px; height: 210px; border-radius: 50%; background: rgba(99, 102, 241, 0.18); }
+.result-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); }
+.result-rate { display: flex; align-items: baseline; gap: 8px; margin-top: 4px; flex-wrap: wrap; }
+.result-value { font-size: clamp(40px, 6vw, 56px); font-weight: 750; letter-spacing: -0.035em; line-height: 1.05; color: #fff; font-variant-numeric: tabular-nums; }
+.result-unit { font-size: 16px; color: var(--ink-muted); font-weight: 600; }
+.result-sub { font-size: 13px; color: var(--ink-muted); margin-top: 8px; }
+.result-stats { display: flex; gap: 30px; margin-top: 18px; flex-wrap: wrap; }
+.result-stat .l { font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); }
+.result-stat .v { font-size: 21px; font-weight: 700; color: #fff; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.result-stat .s { font-size: 11.5px; color: var(--ink-muted); }
+
+.breakdown { margin-top: 18px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 22px; align-items: start; }
+.breakdown h3 { font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-3); font-weight: 700; margin-bottom: 8px; }
+.wf { display: flex; flex-direction: column; }
+.wf-row { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px dashed var(--border); font-size: 13.5px; color: var(--text-2); }
+.wf-row .v { font-weight: 650; color: var(--text); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wf-row.total { border-bottom: 0; border-top: 2px solid var(--text); margin-top: 4px; padding-top: 10px; color: var(--text); font-weight: 700; }
+.wf-row.total .v { font-size: 17px; font-weight: 750; }
+.bands { display: flex; flex-direction: column; gap: 8px; }
+.band { display: flex; justify-content: space-between; align-items: center; gap: 10px; border: 1px solid var(--border); border-radius: 11px; padding: 10px 12px; background: var(--surface-2); }
+.band.mid { border-color: var(--accent); background: var(--accent-soft); }
+.band .name { font-size: 11px; font-weight: 750; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-3); }
+.band.mid .name { color: var(--accent); }
+.band .desc { font-size: 10.5px; color: var(--text-3); margin-top: 1px; }
+.band .rate { text-align: right; white-space: nowrap; }
+.band .rate b { display: block; font-size: 16px; font-weight: 750; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.band .rate span { font-size: 11px; color: var(--text-3); font-variant-numeric: tabular-nums; }
+.calc-foot { padding: 13px 26px; border-top: 1px solid var(--border); background: var(--surface-2); font-size: 12px; color: var(--text-3); line-height: 1.55; }
+
+/* CTA band */
+.cta { margin: 34px 0 8px; background: var(--ink); color: var(--ink-text); border-radius: 18px; padding: 34px 36px; display: grid; grid-template-columns: 1.35fr 1fr; gap: 28px; align-items: center; position: relative; overflow: hidden; }
+.cta::after { content: ""; position: absolute; right: -80px; bottom: -120px; width: 300px; height: 300px; border-radius: 50%; background: rgba(99, 102, 241, 0.16); pointer-events: none; }
+.cta .eyebrow { color: #a5b4fc; }
+.cta h2 { font-size: clamp(24px, 3vw, 32px); line-height: 1.15; letter-spacing: -0.025em; color: #fff; font-weight: 750; }
+.cta p { color: #b8c0dd; font-size: 14.5px; line-height: 1.6; margin-top: 10px; }
+.cta-box { position: relative; z-index: 2; background: rgba(255, 255, 255, 0.05); border: 1px solid #2a3358; border-radius: 14px; padding: 20px; }
+.cta-price { display: flex; align-items: baseline; gap: 8px; }
+.cta-price b { font-size: 40px; font-weight: 750; color: #fff; letter-spacing: -0.03em; }
+.cta-price span { font-size: 13px; color: #9aa3c7; }
+.cta-box ul { list-style: none; padding: 0; margin: 10px 0 16px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #d6dcf2; }
+.cta-box li { display: flex; gap: 8px; align-items: flex-start; }
+.cta-box li::before { content: "✓"; color: #4ade9f; font-weight: 700; }
+.cta-box .btn { width: 100%; height: 48px; font-size: 15px; }
+.cta-fine { font-size: 11px; color: #8a94b8; margin-top: 9px; text-align: center; }
+
+/* content sections */
+.section { padding: 44px 0 6px; }
+.section h2 { font-size: clamp(23px, 3vw, 30px); letter-spacing: -0.025em; line-height: 1.18; font-weight: 750; margin-bottom: 10px; }
+.section p.sub { color: var(--text-2); font-size: 15.5px; max-width: 760px; }
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 22px; }
+.step-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; box-shadow: var(--shadow-sm); }
+.step-no { width: 26px; height: 26px; border-radius: 8px; background: var(--accent-soft); color: var(--accent); font-weight: 750; font-size: 13px; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 10px; }
+.step-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 5px; letter-spacing: -0.01em; }
+.step-card p { font-size: 13px; color: var(--text-2); line-height: 1.55; }
+.cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 22px; }
+.info-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+.info-card h3 { font-size: 15.5px; font-weight: 700; margin-bottom: 6px; }
+.info-card p { font-size: 13.5px; color: var(--text-2); line-height: 1.6; }
+.check-list { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 9px 26px; }
+.check-list li { display: flex; gap: 9px; font-size: 14px; color: var(--text-2); }
+.check-list li::before { content: "✓"; color: var(--good); font-weight: 750; flex: 0 0 auto; }
+.example-box { margin-top: 22px; background: var(--accent-soft); border: 1px solid var(--accent-border); border-radius: 14px; padding: 18px 20px; font-size: 14px; color: var(--text-2); line-height: 1.65; }
+.example-box b { color: var(--text); }
+
+/* FAQ */
+.faq { margin-top: 20px; display: flex; flex-direction: column; gap: 10px; }
+.faq details { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 0 18px; }
+.faq summary { cursor: pointer; list-style: none; padding: 16px 0; font-weight: 700; font-size: 15.5px; letter-spacing: -0.01em; display: flex; justify-content: space-between; gap: 14px; align-items: center; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-size: 20px; color: var(--text-3); font-weight: 500; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { padding: 0 0 16px; font-size: 14px; color: var(--text-2); line-height: 1.65; max-width: 820px; }
+.faq details a { font-weight: 600; }
+
+footer { margin-top: 48px; border-top: 1px solid var(--border); padding: 26px 0 40px; font-size: 12.5px; color: var(--text-3); line-height: 1.65; }
+.foot-row { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+.foot-brand { display: flex; align-items: center; gap: 9px; font-weight: 700; color: var(--text); font-size: 14px; margin-bottom: 6px; }
+.foot-brand .mark { width: 26px; height: 26px; border-radius: 7px; }
+.disclaimer { max-width: 760px; }
+
+@media (max-width: 980px) {
+  .calc-grid { grid-template-columns: 1fr; }
+  .calc-inputs { border-right: 0; border-bottom: 1px solid var(--border); }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cta { grid-template-columns: 1fr; padding: 26px 22px; }
+  .top-nav { display: none; }
+}
+@media (max-width: 720px) {
+  .hero { padding-top: 34px; }
+  .breakdown { grid-template-columns: 1fr; }
+  .cols-3 { grid-template-columns: 1fr; }
+  .check-list { grid-template-columns: 1fr; }
+  .calc-inputs, .calc-results { padding: 20px 16px; }
+  .stepper, .steps { grid-template-columns: 1fr 1fr; }
+  .top-in { height: 56px; }
+  .top .btn { height: 36px; padding: 0 12px; font-size: 12.5px; }
+  .fields { gap: 12px 10px; }
+  .result-stats { gap: 18px; }
+}
+@media (max-width: 440px) {
+  .steps { grid-template-columns: 1fr; }
+  .fields { grid-template-columns: 1fr; }
+  .field.half { grid-column: auto; }
+}
+
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="True Rate OS">
+      <span class="mark" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9"/><path d="M10 19V4"/><path d="M16 19v-7"/><path d="M22 19H2" opacity=".55"/></svg></span>
+      True Rate OS
+    </a>
+    <nav class="top-nav" aria-label="On this page">
+      <a href="#calculator">Calculator</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="../index.html">All free tools</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="https://minsun5.gumroad.com/l/true-rate-profit-os" data-gumroad-link>Get the full OS — $29</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Free calculator · 2027 edition</div>
+      <h1>Free Freelance True Hourly Rate Calculator (2027)</h1>
+      <p class="lead">Work backward from the take-home pay you actually want. This free calculator includes US self-employment tax, your effective federal and state income tax, business overhead, and the real hours you can bill — so you see the rate you must charge, not a salary divided by 2,000 guess.</p>
+      <div class="hero-meta">
+        <span><i class="dot"></i>No signup or email required</span>
+        <span><i class="dot"></i>Runs instantly in your browser</span>
+        <span><i class="dot"></i>US self-employment tax included</span>
+      </div>
+
+      <div class="calc" id="calculator">
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <div class="calc-head">
+              <div class="calc-title">Your numbers</div>
+              <button class="calc-reset" type="button" id="fc-reset">Reset to example</button>
+            </div>
+            <div class="fields">
+              <div class="field full">
+                <label for="fc-takehome">Target annual take-home pay (after tax)</label>
+                <div class="input-wrap is-pre"><span class="affix pre">$</span><input id="fc-takehome" type="number" inputmode="decimal" min="0" step="500" value="95000"></div>
+              </div>
+              <div class="field">
+                <label for="fc-billable">Billable hours per week</label>
+                <input id="fc-billable" class="plain" type="number" inputmode="decimal" min="1" max="80" step="0.5" value="26">
+                <span class="hint">Hours you can actually invoice</span>
+              </div>
+              <div class="field">
+                <label for="fc-woff">Weeks off per year</label>
+                <input id="fc-woff" class="plain" type="number" inputmode="decimal" min="0" max="51" step="1" value="6">
+                <span class="hint">Vacation + holidays + sick</span>
+              </div>
+              <div class="field full">
+                <label for="fc-overhead">Annual business overhead</label>
+                <div class="input-wrap is-pre"><span class="affix pre">$</span><input id="fc-overhead" type="number" inputmode="decimal" min="0" step="100" value="7500"></div>
+                <span class="hint">Software, equipment, insurance, accounting, marketing, website</span>
+              </div>
+              <div class="field">
+                <label for="fc-fed">Federal effective income tax</label>
+                <div class="input-wrap has-post"><input id="fc-fed" type="number" inputmode="decimal" min="0" max="60" step="0.5" value="14"><span class="affix post">%</span></div>
+              </div>
+              <div class="field">
+                <label for="fc-state">State effective income tax</label>
+                <div class="input-wrap has-post"><input id="fc-state" type="number" inputmode="decimal" min="0" max="30" step="0.5" value="5"><span class="affix post">%</span></div>
+                <span class="hint">Use 0% if your state has no income tax</span>
+              </div>
+            </div>
+            <p class="note">Self-employment tax is calculated automatically: <b>15.3% on 92.35% of net profit</b> (12.4% Social Security up to the wage base + 2.9% Medicare), with the deductible half reducing your income tax base.</p>
+          </div>
+
+          <div class="calc-results">
+            <div class="result-hero">
+              <div class="result-label">Your true minimum hourly rate</div>
+              <div class="result-rate"><span class="result-value" id="out-rate">$122.72</span><span class="result-unit">/ hour</span></div>
+              <div class="result-sub" id="out-sub">To keep $95,000 after tax, you must invoice $146,770 a year across 1,196 billable hours.</div>
+              <div class="result-stats">
+                <div class="result-stat"><div class="l">Day rate (8h)</div><div class="v" id="out-day">$982</div></div>
+                <div class="result-stat"><div class="l">Target rate</div><div class="v" id="out-target">$147.26</div><div class="s">Recommended default quote</div></div>
+                <div class="result-stat"><div class="l">Revenue goal</div><div class="v" id="out-goal">$146,770</div><div class="s">Per year</div></div>
+              </div>
+            </div>
+
+            <div class="breakdown">
+              <div>
+                <h3>Where the money goes</h3>
+                <div class="wf">
+                  <div class="wf-row"><span>Take-home pay (after tax)</span><span class="v" id="out-takehome">$95,000</span></div>
+                  <div class="wf-row"><span>Self-employment tax</span><span class="v" id="out-se">$19,678</span></div>
+                  <div class="wf-row"><span>Federal income tax</span><span class="v" id="out-fed">$18,120</span></div>
+                  <div class="wf-row"><span>State income tax</span><span class="v" id="out-state">$6,472</span></div>
+                  <div class="wf-row"><span>Business overhead</span><span class="v" id="out-overhead">$7,500</span></div>
+                  <div class="wf-row total"><span>Annual revenue goal</span><span class="v" id="out-total">$146,770</span></div>
+                </div>
+                <p class="hint-line" id="out-formula" style="margin-top:8px;font-size:11.5px;color:var(--text-3)">$146,770 ÷ 1,196 billable hours (26 hrs/week × 46 weeks) = $122.72/hr</p>
+              </div>
+              <div>
+                <h3>Your quote bands</h3>
+                <div class="bands">
+                  <div class="band"><div><div class="name">Floor</div><div class="desc">Walk-away minimum</div></div><div class="rate"><b id="out-band-floor">$122.72/hr</b><span id="out-band-floor-day">$982 / day</span></div></div>
+                  <div class="band mid"><div><div class="name">Target</div><div class="desc">Recommended quote</div></div><div class="rate"><b id="out-band-target">$147.26/hr</b><span id="out-band-target-day">$1,178 / day</span></div></div>
+                  <div class="band"><div><div class="name">Anchor</div><div class="desc">Open high for valuable work</div></div><div class="rate"><b id="out-band-anchor">$184.08/hr</b><span id="out-band-anchor-day">$1,473 / day</span></div></div>
+                </div>
+              </div>
+            </div>
+            <div id="fc-warn" style="display:none;margin-top:14px;padding:10px 12px;border-radius:10px;background:#fdf3e1;color:#9a5b08;font-size:13px;font-weight:600">Enter at least 1 billable hour per week to calculate your rate.</div>
+          </div>
+        </div>
+        <div class="calc-foot"><b>Planning estimate — not tax, legal, or financial advice.</b> Results depend on the effective tax rates and hours you enter and are simplified US federal estimates (no credits, QBI, state-specific rules, or W-2 wages). Confirm your tax situation with a licensed CPA or tax advisor. Everything runs locally in your browser; nothing is sent anywhere.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="cta">
+      <div>
+        <div class="eyebrow">True Rate &amp; Profit OS · $29 one-time</div>
+        <h2>Know your rate. Then run your whole business on it.</h2>
+        <p>This calculator gives you the number. True Rate &amp; Profit OS gives you the system around it: three-tier quote bands with scope buffers, project profitability and scope-creep tracking, an invoice &amp; AR ledger that sets aside your tax reserve, a quarterly 1040-ES planner, deductible expense tracking, and print-ready quotes and invoices on US Letter or A4 — plus a formula-driven Excel workbook and a 20+ page Quick Start Guide.</p>
+      </div>
+      <div class="cta-box">
+        <div class="cta-price"><b>$29</b><span>one-time · instant download</span></div>
+        <ul>
+          <li>Local-first web app — works offline in any browser</li>
+          <li>Companion Excel workbook with live formulas</li>
+          <li>Quick Start Guide (PDF) + license</li>
+          <li>Free updates · 14-day refund if a file won't open</li>
+        </ul>
+        <a class="btn btn-primary" href="https://minsun5.gumroad.com/l/true-rate-profit-os" data-gumroad-link>Get True Rate &amp; Profit OS — $29 →</a>
+        <div class="cta-fine">No subscription. No account. Your data stays on your device.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how-it-works">
+    <div class="wrap">
+      <div class="eyebrow">The method</div>
+      <h2>How your true hourly rate is calculated</h2>
+      <p class="sub">Four steps turn a take-home goal into a rate you can defend in a client conversation — and into three quote bands you can actually use.</p>
+      <div class="steps">
+        <div class="step-card"><div class="step-no">1</div><h3>Start with take-home pay</h3><p>Enter the amount you want to keep after income tax and self-employment tax. This is your lifestyle goal, not your revenue.</p></div>
+        <div class="step-card"><div class="step-no">2</div><h3>Count real billable hours</h3><p>Billable hours per week × weeks worked (52 minus vacation, holidays, and sick time). In the example: 26 × 46 = 1,196 hours — not 2,080.</p></div>
+        <div class="step-card"><div class="step-no">3</div><h3>Gross up for taxes and overhead</h3><p>Add 15.3% self-employment tax on 92.35% of net profit, federal and state income tax at your effective rates, and annual business overhead.</p></div>
+        <div class="step-card"><div class="step-no">4</div><h3>Divide by billable hours</h3><p>Revenue goal ÷ billable hours = your true minimum rate. Target applies a 1.2× cushion; Anchor opens at 1.5× for high-value or urgent work.</p></div>
+      </div>
+      <div class="example-box"><b>Worked example.</b> To take home <b>$95,000</b>, a freelancer with 26 billable hours a week, 6 weeks off, $7,500 overhead, 14% federal, and 5% state needs <b>$139,270</b> of pre-tax profit and <b>$146,770</b> of revenue. Across 1,196 billable hours, that is <b>$122.72 per hour</b> — a $982 day rate, a $147.26 Target rate, and a $184.08 Anchor rate. Total tax reserve: $44,270, or 30.2% of revenue.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="eyebrow">Why it matters</div>
+      <h2>Why most freelance rate calculators are wrong</h2>
+      <p class="sub">A rate is only useful if it survives a real year of freelancing — including the parts clients never see.</p>
+      <div class="cols-3">
+        <div class="info-card"><h3>They divide salary by 2,080</h3><p>Nobody bills 40 hours a week for 52 weeks. Sales calls, proposals, admin, and learning are unpaid, and you need time off. Using 1,000–1,400 real billable hours instead of 2,080 immediately changes the answer.</p></div>
+        <div class="info-card"><h3>They forget self-employment tax</h3><p>As a self-employed person in the US you pay both the employee and employer shares of Social Security and Medicare: 15.3% of 92.35% of net profit, plus income tax on top. That is why gross revenue has to be much higher than take-home pay.</p></div>
+        <div class="info-card"><h3>They ignore overhead and scope creep</h3><p>Software, insurance, hardware, and accounting come out of your revenue before you get paid. And a fixed-fee quote that assumes 20 hours but takes 31 destroys the margin — the real rate is measured per actual hour worked.</p></div>
+      </div>
+      <h2 style="margin-top:36px;font-size:22px">Who should use this calculator?</h2>
+      <ul class="check-list">
+        <li>Freelance designers, developers, writers, marketers, and consultants</li>
+        <li>Independent contractors and 1099 consultants in the United States</li>
+        <li>Freelancers outside the US who want to set their own effective tax rates</li>
+        <li>Anyone moving from a salary to freelancing and pricing a first proposal</li>
+        <li>Established freelancers who want to check whether it is time to raise rates</li>
+        <li>Solopreneurs who bill fixed fees, retainers, or hourly</li>
+        <li>Coaches, advisors, and specialists pricing a day rate</li>
+        <li>Agencies and studios checking a team member's true cost rate</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="eyebrow">FAQ</div>
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details open><summary>How do I calculate my true hourly rate as a freelancer?</summary><p>Add up the take-home pay you want and the taxes and business overhead you must cover to earn it, then divide that annual revenue goal by the number of hours you can actually bill in a year. Real billable hours equal billable hours per week multiplied by the weeks you actually work after vacation, holidays, and sick time.</p></details>
+        <details><summary>Does this calculator include US self-employment tax?</summary><p>Yes. It estimates self-employment tax at 15.3% of 92.35% of your net profit — 12.4% Social Security up to the Social Security wage base plus 2.9% Medicare — and then applies half of that tax as a deduction before estimating federal and state income tax at the effective rates you enter.</p></details>
+        <details><summary>What is the difference between billable and non-billable hours?</summary><p>Billable hours are the hours you can invoice to clients. Non-billable hours are admin, sales calls, proposals, invoicing, bookkeeping, and learning. This free calculator assumes non-billable time is zero because it asks only for billable hours per week; the paid True Rate &amp; Profit OS lets you enter non-billable hours separately and shows your effective rate across all working hours.</p></details>
+        <details><summary>How many billable hours per week should a freelancer use?</summary><p>Most freelancers can realistically bill 20 to 30 hours in a 40-hour week once sales, admin, and learning are counted. Enter a number you have actually achieved in a normal week rather than the maximum you hope to work.</p></details>
+        <details><summary>What if I live outside the United States?</summary><p>The revenue math works in any currency: set the Federal and State effective tax rates to the total rate you expect to pay (set one to 0% and put your combined rate in the other) and replace the self-employment tax with your own country's contribution rate. The built-in 15.3% self-employment tax is modeled on US federal rules.</p></details>
+        <details><summary>Why is my true hourly rate higher than my salary divided by 2,000?</summary><p>Dividing a salary by 2,000 hours assumes 40 billable hours a week for 50 weeks, ignores taxes the employer would normally share, ignores business overhead, and counts no vacation. Counting only realistic billable hours and grossing up for self-employment tax, income tax, and overhead typically produces a rate 2 to 3 times the salary-based number.</p></details>
+        <details><summary>Is this calculator really free?</summary><p>Yes — no signup and no email required. If you want the full system for quoting, tracking project margins, managing invoices and tax reserves, and printing quotes and invoices, True Rate &amp; Profit OS is a $29 one-time download that includes a web app, an Excel workbook, and a Quick Start Guide.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div>
+        <div class="foot-brand"><span class="mark" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9"/><path d="M10 19V4"/><path d="M16 19v-7"/><path d="M22 19H2" opacity=".55"/></svg></span>True Rate OS</div>
+        <div class="disclaimer">Free Freelance True Hourly Rate Calculator (2027) is an educational planning tool — not tax, legal, accounting, or financial advice. Estimates use simplified US federal self-employment tax rules and the effective tax rates you enter; they do not include credits, QBI, state-specific rules, or every deduction. Tax law and thresholds change. Confirm your situation with a licensed CPA or tax advisor. This page runs entirely in your browser and does not send your numbers anywhere.</div>
+      </div>
+      <div style="text-align:right;min-width:220px">
+        <a href="https://minsun5.gumroad.com/l/true-rate-profit-os" data-gumroad-link style="font-weight:700;color:var(--accent);text-decoration:none">True Rate &amp; Profit OS — $29 →</a>
+        <div style="margin-top:6px">© 2026 True Rate OS · 2027 Edition</div>
+        <div style="margin-top:6px"><a href="../index.html" style="color:var(--text-2);text-decoration:none">All free tools · LedgerCraft Studio →</a></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* True Rate & Profit OS — calculation engine.
+ * Pure functions only: no DOM, no storage, no network. Exposed as global `TR`.
+ * All money is USD unless the UI formats it in another display currency.
+ */
+(function (global) {
+  'use strict';
+
+  var SE_BASE_FACTOR = 0.9235;      // 92.35% of net profit is subject to SE tax
+  var SS_RATE = 0.124;               // Social Security portion (12.4%)
+  var MEDICARE_RATE = 0.029;         // Medicare portion (2.9%)
+  var ADDL_MEDICARE_RATE = 0.009;    // Additional Medicare (0.9% over threshold)
+  var HEALTHY_MARGIN = 0.20;         // 20%+ margin = Healthy
+  var SAFE_HARBOR_AGI = 150000;      // 110% safe harbor applies above this prior AGI
+
+  var QUARTERS = [
+    { id: 'Q1', period: 'Jan 1 – Mar 31', due: '2027-04-15', dueLabel: 'Apr 15, 2027' },
+    { id: 'Q2', period: 'Apr 1 – May 31', due: '2027-06-15', dueLabel: 'Jun 15, 2027' },
+    { id: 'Q3', period: 'Jun 1 – Aug 31', due: '2027-09-15', dueLabel: 'Sep 15, 2027' },
+    { id: 'Q4', period: 'Sep 1 – Dec 31', due: '2028-01-15', dueLabel: 'Jan 15, 2028' }
+  ];
+
+  var EXPENSE_CATEGORIES = [
+    'Software & Subscriptions', 'Equipment & Hardware', 'Insurance', 'Professional Services',
+    'Marketing & Advertising', 'Home Office', 'Travel', 'Meals (50% limit)',
+    'Education & Training', 'Bank & Processing Fees', 'Other'
+  ];
+  var PROJECT_TYPES = ['Fixed fee', 'Retainer', 'Hourly'];
+
+  function round2(v) {
+    var n = Number(v);
+    if (!isFinite(n)) return 0;
+    return Math.round((n + (n >= 0 ? 1 : -1) * Number.EPSILON) * 100) / 100;
+  }
+  function num(v, fallback) {
+    if (typeof v === 'number') return isFinite(v) ? v : (fallback || 0);
+    if (v === null || v === undefined) return fallback || 0;
+    var n = parseFloat(String(v).replace(/[,$%\s]/g, ''));
+    return isFinite(n) ? n : (fallback || 0);
+  }
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+
+  // ---- Dates (ISO yyyy-mm-dd, UTC-safe) ----
+  function parseISO(s) {
+    if (!s) return null;
+    var m = String(s).slice(0, 10).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (!m) return null;
+    return Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+  }
+  function toISO(ms) {
+    var d = new Date(ms);
+    return d.getUTCFullYear() + '-' + pad2(d.getUTCMonth() + 1) + '-' + pad2(d.getUTCDate());
+  }
+  function addDays(iso, days) {
+    var ms = parseISO(iso);
+    if (ms === null) return iso;
+    return toISO(ms + Math.round(num(days) * 86400000));
+  }
+  // Whole days from date a to date b (positive when b is after a).
+  function dayDiff(aISO, bISO) {
+    var a = parseISO(aISO), b = parseISO(bISO);
+    if (a === null || b === null) return 0;
+    return Math.round((b - a) / 86400000);
+  }
+  function localTodayISO(now) {
+    var d = now || new Date();
+    return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  }
+  function formatDatePretty(iso) {
+    var ms = parseISO(iso);
+    if (ms === null) return '';
+    var d = new Date(ms);
+    var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    return months[d.getUTCMonth()] + ' ' + d.getUTCDate() + ', ' + d.getUTCFullYear();
+  }
+
+  // ---- US Self-Employment Tax ----
+  // 15.3% on 92.35% of net profit (12.4% Social Security up to the wage base,
+  // 2.9% Medicare on all of it, plus the 0.9% Additional Medicare over the threshold).
+  function seTax(profit, opts) {
+    var o = opts || {};
+    var p = Math.max(0, num(profit));
+    var ssWageBase = o.ssWageBase === undefined || o.ssWageBase === null ? 176100 : Math.max(0, num(o.ssWageBase));
+    var addlThreshold = o.addlThreshold === undefined || o.addlThreshold === null ? 200000 : Math.max(0, num(o.addlThreshold));
+    var seBase = p * SE_BASE_FACTOR;
+    var ssTax = SS_RATE * Math.min(seBase, ssWageBase);
+    var medicareTax = MEDICARE_RATE * seBase;
+    var addlMedicare = ADDL_MEDICARE_RATE * Math.max(0, seBase - addlThreshold);
+    var total = ssTax + medicareTax + addlMedicare;
+    return {
+      profit: round2(p), seBase: round2(seBase), ssTax: round2(ssTax),
+      medicareTax: round2(medicareTax), addlMedicare: round2(addlMedicare),
+      total: round2(total), deductibleHalf: round2(total / 2)
+    };
+  }
+
+  // Taxes owed on a net business profit. fedRate / stateRate are decimals (0.14 = 14%).
+  function taxesForProfit(profit, opts) {
+    var o = opts || {};
+    var p = Math.max(0, num(profit));
+    var ssWageBase = o.ssWageBase === undefined || o.ssWageBase === null ? 176100 : Math.max(0, num(o.ssWageBase));
+    var addlThreshold = o.addlThreshold === undefined || o.addlThreshold === null ? 200000 : Math.max(0, num(o.addlThreshold));
+    var fedRate = clamp(num(o.fedRate), 0, 1);
+    var stateRate = clamp(num(o.stateRate), 0, 1);
+    var seBase = p * SE_BASE_FACTOR;
+    var ssTax = SS_RATE * Math.min(seBase, ssWageBase);
+    var medicareTax = MEDICARE_RATE * seBase;
+    var addlMedicare = ADDL_MEDICARE_RATE * Math.max(0, seBase - addlThreshold);
+    var seTotalRaw = ssTax + medicareTax + addlMedicare;
+    var halfSE = seTotalRaw / 2;
+    var taxableRaw = Math.max(0, p - halfSE);
+    var fedRaw = taxableRaw * fedRate;
+    var stateRaw = taxableRaw * stateRate;
+    var totalTaxRaw = seTotalRaw + fedRaw + stateRaw;
+    return {
+      profit: round2(p),
+      se: {
+        profit: round2(p), seBase: round2(seBase), ssTax: round2(ssTax),
+        medicareTax: round2(medicareTax), addlMedicare: round2(addlMedicare),
+        total: round2(seTotalRaw), deductibleHalf: round2(halfSE)
+      },
+      taxableIncome: round2(taxableRaw),
+      fedTax: round2(fedRaw),
+      stateTax: round2(stateRaw),
+      totalTax: round2(totalTaxRaw),
+      takeHome: round2(p - totalTaxRaw),
+      // raw (unrounded) helpers used by the solver
+      _seTotalRaw: seTotalRaw, _totalTaxRaw: totalTaxRaw, _takeHomeRaw: p - totalTaxRaw
+    };
+  }
+
+  // Solve for the pre-tax net profit that leaves `targetTakeHome` after SE + income taxes.
+  // Monotonic, so bisection converges quickly and handles the Social Security cap.
+  function solveProfit(targetTakeHome, opts) {
+    var T = Math.max(0, num(targetTakeHome));
+    if (T <= 0) {
+      var z = taxesForProfit(0, opts);
+      z.targetTakeHome = 0; z.iterations = 0;
+      return z;
+    }
+    var lo = T, hi = Math.max(T * 2, T + 1000), guard = 0;
+    while (taxesForProfit(hi, opts)._takeHomeRaw < T && guard < 80) { hi *= 2; guard++; }
+    var it = 0;
+    for (; it < 140; it++) {
+      var mid = (lo + hi) / 2;
+      if (taxesForProfit(mid, opts)._takeHomeRaw < T) lo = mid; else hi = mid;
+      if (hi - lo < 0.004) break;
+    }
+    var profit = round2(hi);
+    var res = taxesForProfit(profit, opts);
+    res.profit = profit;
+    res.targetTakeHome = T;
+    res.iterations = it + 1;
+    return res;
+  }
+
+  // ---- True Hourly Rate Engine ----
+  // rate.fedRate / rate.stateRate are PERCENT numbers (14 = 14%).
+  function trueRate(rate, taxOpts) {
+    var r = rate || {};
+    var o = taxOpts || {};
+    var overhead = r.overhead || {};
+    var overheadTotalRaw = 0;
+    Object.keys(overhead).forEach(function (k) { overheadTotalRaw += Math.max(0, num(overhead[k])); });
+    var overheadTotal = round2(overheadTotalRaw);
+
+    var vacationWeeks = clamp(num(r.vacationWeeks), 0, 52);
+    var sickWeeks = clamp(num(r.sickWeeks), 0, 52);
+    var weeksWorked = clamp(52 - vacationWeeks - sickWeeks, 1, 52);
+    var billablePerWeek = Math.max(0, num(r.billableHoursPerWeek));
+    var nonBillablePerWeek = Math.max(0, num(r.nonBillableHoursPerWeek));
+    var annualBillableHours = billablePerWeek * weeksWorked;
+    var annualWorkHours = (billablePerWeek + nonBillablePerWeek) * weeksWorked;
+    var hoursPerDay = Math.max(0, num(r.hoursPerDay)) || 8;
+    var fedRate = clamp(num(r.fedRate), 0, 100) / 100;
+    var stateRate = clamp(num(r.stateRate), 0, 100) / 100;
+    var targetMult = Math.max(1, num(r.targetMultiplier) || 1.2);
+    var anchorMult = Math.max(targetMult, num(r.anchorMultiplier) || 1.5);
+
+    var solve = solveProfit(r.targetTakeHome, {
+      fedRate: fedRate, stateRate: stateRate,
+      ssWageBase: r.ssWageBase === undefined || r.ssWageBase === null || r.ssWageBase === '' ? (o.ssWageBase || 176100) : r.ssWageBase,
+      addlThreshold: r.addlThreshold === undefined || r.addlThreshold === null || r.addlThreshold === '' ? (o.addlThreshold || 200000) : r.addlThreshold
+    });
+    var revenueNeededRaw = solve.profit + overheadTotalRaw;
+    var minHourly = annualBillableHours > 0 ? revenueNeededRaw / annualBillableHours : 0;
+    var hoursPerMonth = (annualBillableHours / 12);
+
+    var out = {
+      targetTakeHome: round2(Math.max(0, num(r.targetTakeHome))),
+      overheadTotal: overheadTotal,
+      weeksWorked: round2(weeksWorked),
+      billablePerWeek: round2(billablePerWeek),
+      nonBillablePerWeek: round2(nonBillablePerWeek),
+      annualBillableHours: round2(annualBillableHours),
+      annualWorkHours: round2(annualWorkHours),
+      hoursPerDay: round2(hoursPerDay),
+      billableSharePct: (billablePerWeek + nonBillablePerWeek) > 0 ? round2(billablePerWeek / (billablePerWeek + nonBillablePerWeek) * 100) : 0,
+      profitNeeded: solve.profit,
+      seTax: solve.se.total,
+      seDetail: solve.se,
+      deductibleHalfSE: solve.se.deductibleHalf,
+      taxableIncome: solve.taxableIncome,
+      fedTax: solve.fedTax,
+      stateTax: solve.stateTax,
+      totalTax: solve.totalTax,
+      takeHomeActual: solve.takeHome,
+      takeHomeAfterTax: solve.takeHome,
+      revenueNeeded: round2(revenueNeededRaw),
+      monthlyRevenue: round2(revenueNeededRaw / 12),
+      weeklyRevenue: round2(revenueNeededRaw / weeksWorked),
+      incomePerBillableHour: round2(minHourly),
+      minHourly: round2(minHourly),
+      minDayRate: round2(minHourly * hoursPerDay),
+      targetHourly: round2(minHourly * targetMult),
+      targetDayRate: round2(minHourly * targetMult * hoursPerDay),
+      anchorHourly: round2(minHourly * anchorMult),
+      anchorDayRate: round2(minHourly * anchorMult * hoursPerDay),
+      targetMultiplier: targetMult,
+      anchorMultiplier: anchorMult,
+      allHoursRate: annualWorkHours > 0 ? round2(revenueNeededRaw / annualWorkHours) : 0,
+      taxBurdenPct: revenueNeededRaw > 0 ? round2(solve.totalTax / revenueNeededRaw * 100) : 0,
+      taxOnProfitPct: solve.profit > 0 ? round2(solve.totalTax / solve.profit * 100) : 0,
+      fedRatePct: round2(fedRate * 100),
+      stateRatePct: round2(stateRate * 100),
+      overheadPct: revenueNeededRaw > 0 ? round2(overheadTotalRaw / revenueNeededRaw * 100) : 0,
+      takeHomePct: revenueNeededRaw > 0 ? round2(solve.takeHome / revenueNeededRaw * 100) : 0,
+      monthlyBillableHours: round2(hoursPerMonth),
+      _raw: { revenueNeededRaw: revenueNeededRaw, minHourly: minHourly, targetMult: targetMult, anchorMult: anchorMult, overheadTotalRaw: overheadTotalRaw }
+    };
+    out.breakdown = {
+      takeHomeAfterTax: solve.takeHome,
+      profitBeforeTax: round2(solve.profit),
+      seTax: solve.se.total, fedTax: solve.fedTax, stateTax: solve.stateTax,
+      totalTax: solve.totalTax, overhead: overheadTotal,
+      revenueNeeded: round2(revenueNeededRaw)
+    };
+    return out;
+  }
+
+  // 3-tier quote bands for a project of `hours` with an optional risk buffer (%).
+  function quoteBands(rateRes, hours, bufferPct) {
+    var h = Math.max(0, num(hours));
+    var b = Math.max(0, num(bufferPct));
+    var adj = h * (1 + b / 100);
+    var minH = rateRes.minHourly, tgtH = rateRes.targetHourly, ancH = rateRes.anchorHourly;
+    return {
+      hours: round2(h), bufferPct: round2(b), adjustedHours: round2(adj),
+      floor: { hourly: minH, total: round2(minH * adj) },
+      target: { hourly: tgtH, total: round2(tgtH * adj) },
+      anchor: { hourly: ancH, total: round2(ancH * adj) }
+    };
+  }
+
+  // ---- Project Profitability ----
+  function projectMetrics(p, minHourly, cfg) {
+    var c = Object.assign({ healthyThreshold: HEALTHY_MARGIN }, cfg || {});
+    var project = p || {};
+    var type = project.type || 'Fixed fee';
+    var est = Math.max(0, num(project.estHours));
+    var act = Math.max(0, num(project.actualHours));
+    var direct = Math.max(0, num(project.directCosts));
+    var billedHours = act > 0 ? act : est;
+    var revenue;
+    if (type === 'Hourly') revenue = Math.max(0, num(project.hourlyRate)) * billedHours;
+    else revenue = Math.max(0, num(project.contractAmount));
+    var rate = Math.max(0, num(minHourly));
+    var timeCost = act * rate;
+    var profit = revenue - direct - timeCost;
+    var margin = revenue > 0 ? profit / revenue : 0;
+    var ehr = act > 0 ? (revenue - direct) / act : 0;
+    var ehrGross = act > 0 ? revenue / act : 0;
+    var overrunHours = Math.max(0, act - est);
+    var overrunPct = est > 0 ? (act - est) / est * 100 : 0;
+    var scopeCreep = est > 0 && act > est * 1.05;
+    var health = 'healthy';
+    if (revenue <= 0 && act <= 0) health = 'empty';
+    else if (margin >= c.healthyThreshold) health = 'healthy';
+    else if (margin >= 0) health = 'warning';
+    else health = 'underpriced';
+
+    // profit >= h * revenue  <=>  revenue >= costs / (1 - h)
+    var healthyPriceAtActual = round2((direct + timeCost) / (1 - c.healthyThreshold));
+    var priceAtEstimate = round2((direct + est * rate) / (1 - c.healthyThreshold));
+    var maxHoursHealthy = rate > 0 ? Math.max(0, (revenue * (1 - c.healthyThreshold) - direct) / rate) : 0;
+    var breakevenHours = rate > 0 ? Math.max(0, (revenue - direct) / rate) : 0;
+    var targetHourly = rate * 1.2;
+
+    return {
+      id: project.id, name: project.name || 'Untitled project', client: project.client || '', type: type,
+      estHours: round2(est), actualHours: round2(act), directCosts: round2(direct),
+      revenue: round2(revenue), timeCost: round2(timeCost), profit: round2(profit),
+      marginPct: round2(margin * 100), ehr: round2(ehr), ehrGross: round2(ehrGross),
+      overrunHours: round2(overrunHours), overrunPct: round2(overrunPct),
+      scopeCreep: scopeCreep, health: health,
+      healthyPriceAtActual: healthyPriceAtActual, priceAtEstimate: priceAtEstimate,
+      maxHoursHealthy: round2(maxHoursHealthy), breakevenHours: round2(breakevenHours),
+      hourlyRate: round2(num(project.hourlyRate)), contractAmount: round2(num(project.contractAmount)),
+      minHourly: rate, targetHourly: round2(targetHourly),
+      healthyThresholdPct: round2(c.healthyThreshold * 100),
+      isOverEstimate: est > 0 && act > est
+    };
+  }
+
+  function portfolioSummary(projects, minHourly, cfg) {
+    var rows = (projects || []).map(function (p) { return projectMetrics(p, minHourly, cfg); });
+    var revenue = 0, direct = 0, timeCost = 0, profit = 0, hours = 0, est = 0;
+    var counts = { healthy: 0, warning: 0, underpriced: 0, empty: 0 };
+    rows.forEach(function (m) {
+      revenue += m.revenue; direct += m.directCosts; timeCost += m.timeCost; profit += m.profit;
+      hours += m.actualHours; est += m.estHours;
+      counts[m.health] = (counts[m.health] || 0) + 1;
+    });
+    var marginPct = revenue > 0 ? profit / revenue * 100 : 0;
+    var ehr = hours > 0 ? (revenue - direct) / hours : 0;
+    return {
+      rows: rows, count: rows.length,
+      revenue: round2(revenue), directCosts: round2(direct), timeCost: round2(timeCost),
+      profit: round2(profit), marginPct: round2(marginPct), totalHours: round2(hours),
+      estimatedHours: round2(est), ehr: round2(ehr), counts: counts,
+      scopeCreepCount: rows.filter(function (m) { return m.scopeCreep; }).length
+    };
+  }
+
+  // ---- Invoicing & AR ----
+  function invoiceStatus(inv, todayISO) {
+    var i = inv || {};
+    var today = todayISO || localTodayISO();
+    if (i.status === 'Paid') return { code: 'paid', label: 'Paid', daysPastDue: 0 };
+    if (i.status === 'Draft') return { code: 'draft', label: 'Draft', daysPastDue: 0 };
+    var due = i.dueDate;
+    if (!parseISO(due)) return { code: 'open', label: 'Open', daysPastDue: 0 };
+    var past = dayDiff(due, today); // > 0 means past due
+    if (past > 0) return { code: 'overdue', label: 'Overdue ' + past + 'd', daysPastDue: past, daysUntilDue: -past };
+    if (past === 0) return { code: 'due', label: 'Due today', daysPastDue: 0, daysUntilDue: 0 };
+    if (past >= -7) return { code: 'soon', label: 'Due in ' + (-past) + 'd', daysPastDue: 0, daysUntilDue: -past };
+    return { code: 'open', label: 'Open', daysPastDue: 0, daysUntilDue: -past };
+  }
+
+  function arSummary(invoices, todayISO, reserveRatePct) {
+    var today = todayISO || localTodayISO();
+    var rate = clamp(num(reserveRatePct), 0, 100);
+    var list = invoices || [];
+    var outstanding = 0, overdueAmount = 0, overdueCount = 0, currentAmount = 0, dueSoonAmount = 0;
+    var collected = 0, draftAmount = 0;
+    var aging = { current: 0, d1_30: 0, d31_60: 0, d61_90: 0, d90plus: 0 };
+    var clientMap = {};
+    var rows = list.map(function (inv) {
+      var st = invoiceStatus(inv, today);
+      var amt = Math.max(0, num(inv.amount));
+      var row = {
+        invoice: inv, status: st, amount: amt,
+        reserve: round2(amt * rate / 100)
+      };
+      if (inv.status === 'Draft') { draftAmount += amt; }
+      else {
+        var key = inv.client || 'Unnamed client';
+        if (!clientMap[key]) clientMap[key] = { client: key, total: 0, outstanding: 0, overdue: 0, paid: 0, count: 0 };
+        clientMap[key].total += amt; clientMap[key].count += 1;
+        if (inv.status === 'Paid') {
+          collected += amt; row.reserve = round2(amt * rate / 100);
+          clientMap[key].paid += amt;
+        } else {
+          outstanding += amt; clientMap[key].outstanding += amt;
+          if (st.code === 'overdue') {
+            overdueAmount += amt; overdueCount += 1; clientMap[key].overdue += amt;
+            if (st.daysPastDue <= 30) aging.d1_30 += amt;
+            else if (st.daysPastDue <= 60) aging.d31_60 += amt;
+            else if (st.daysPastDue <= 90) aging.d61_90 += amt;
+            else aging.d90plus += amt;
+          } else {
+            currentAmount += amt; aging.current += amt;
+            if (st.code === 'soon' || st.code === 'due') dueSoonAmount += amt;
+          }
+        }
+      }
+      return row;
+    });
+    var totalInvoiced = collected + outstanding;
+    var clients = Object.keys(clientMap).map(function (k) {
+      var c = clientMap[k];
+      c.total = round2(c.total); c.outstanding = round2(c.outstanding); c.overdue = round2(c.overdue); c.paid = round2(c.paid);
+      c.sharePct = totalInvoiced > 0 ? round2(c.total / totalInvoiced * 100) : 0;
+      c.risk = c.sharePct >= 40 ? 'High' : (c.sharePct >= 25 ? 'Moderate' : 'Low');
+      return c;
+    }).sort(function (a, b) { return b.total - a.total; });
+    var top = clients[0] || null;
+    var hhi = clients.reduce(function (s, c) { return s + Math.pow(c.sharePct / 100, 2); }, 0);
+    var concentrationRisk = !top ? 'None' : (top.sharePct >= 40 ? 'High' : (top.sharePct >= 25 ? 'Moderate' : 'Low'));
+    return {
+      rows: rows,
+      outstanding: round2(outstanding), overdueAmount: round2(overdueAmount), overdueCount: overdueCount,
+      currentAmount: round2(currentAmount), dueSoonAmount: round2(dueSoonAmount),
+      collected: round2(collected), draftAmount: round2(draftAmount),
+      reserveRatePct: round2(rate),
+      reserveOnPaid: round2(collected * rate / 100),
+      reserveOnOutstanding: round2(outstanding * rate / 100),
+      reserveOnOverdue: round2(overdueAmount * rate / 100),
+      aging: {
+        current: round2(aging.current), d1_30: round2(aging.d1_30), d31_60: round2(aging.d31_60),
+        d61_90: round2(aging.d61_90), d90plus: round2(aging.d90plus)
+      },
+      clients: clients, topClient: top, concentrationRisk: concentrationRisk, hhi: round2(hhi * 10000) / 10000,
+      totalInvoiced: round2(totalInvoiced), count: list.length
+    };
+  }
+
+  // ---- Expenses ----
+  function expenseSummary(expenses) {
+    var rows = (expenses || []).map(function (e) {
+      var amount = Math.max(0, num(e.amount));
+      var pct = clamp(num(e.businessUsePct, 100), 0, 100);
+      return Object.assign({}, e, {
+        amount: round2(amount), businessUsePct: round2(pct),
+        deductible: round2(amount * pct / 100)
+      });
+    });
+    var total = 0, deductible = 0, catMap = {};
+    rows.forEach(function (e) {
+      total += e.amount; deductible += e.deductible;
+      var k = e.category || 'Other';
+      if (!catMap[k]) catMap[k] = { category: k, total: 0, deductible: 0, count: 0 };
+      catMap[k].total += e.amount; catMap[k].deductible += e.deductible; catMap[k].count += 1;
+    });
+    var categories = Object.keys(catMap).map(function (k) {
+      var c = catMap[k];
+      c.total = round2(c.total); c.deductible = round2(c.deductible);
+      c.sharePct = deductible > 0 ? round2(c.deductible / deductible * 100) : 0;
+      return c;
+    }).sort(function (a, b) { return b.deductible - a.deductible; });
+    return { rows: rows, count: rows.length, total: round2(total), deductible: round2(deductible), categories: categories };
+  }
+
+  // ---- Quarterly Estimated Tax (Form 1040-ES style, equal installments) ----
+  function quarterlyTax(annualProfit, opts) {
+    var o = opts || {};
+    var taxes = taxesForProfit(annualProfit, { fedRate: o.fedRate, stateRate: o.stateRate, ssWageBase: o.ssWageBase, addlThreshold: o.addlThreshold });
+    var credits = Math.max(0, num(o.credits));
+    var liabilityRaw = Math.max(0, taxes._totalTaxRaw - credits);
+    var priorYearTax = Math.max(0, num(o.priorYearTax));
+    var priorAGI = Math.max(0, num(o.priorAGI));
+    var safeHarborFactor = priorAGI > SAFE_HARBOR_AGI ? 1.10 : 1.00;
+    var safeHarborRaw = priorYearTax * safeHarborFactor;
+    var ninetyPctRaw = 0.90 * liabilityRaw;
+    var useSafeHarbor = priorYearTax > 0 && safeHarborRaw < ninetyPctRaw;
+    var requiredAnnualRaw = Math.max(0, useSafeHarbor ? safeHarborRaw : ninetyPctRaw);
+    var quarterly = round2(requiredAnnualRaw / 4);
+    var quarters = QUARTERS.map(function (q, idx) {
+      return {
+        id: q.id, period: q.period, due: q.due, dueLabel: q.dueLabel,
+        amount: quarterly, index: idx,
+        dueSoonLabel: q.dueLabel
+      };
+    });
+    return {
+      annualProfit: round2(Math.max(0, num(annualProfit))),
+      taxes: taxes,
+      seTax: taxes.se.total, fedTax: taxes.fedTax, stateTax: taxes.stateTax,
+      credits: round2(credits), liability: round2(liabilityRaw),
+      ninetyPercent: round2(ninetyPctRaw),
+      safeHarborFactorPct: round2(safeHarborFactor * 100),
+      safeHarbor: round2(safeHarborRaw),
+      priorYearTax: round2(priorYearTax), priorAGI: round2(priorAGI),
+      useSafeHarbor: useSafeHarbor,
+      method: useSafeHarbor ? 'prior-year safe harbor (' + Math.round(safeHarborFactor * 100) + '% of prior-year tax)' : '90% of current-year tax',
+      requiredAnnual: round2(requiredAnnualRaw),
+      quarterly: quarterly,
+      quarters: quarters,
+      safeHarborShortfallHint: priorYearTax <= 0 ? 'Enter last year\'s total tax to compare the prior-year safe harbor.' : ''
+    };
+  }
+
+  // ---- Documents (quotes / invoices) ----
+  function docTotals(doc) {
+    var d = doc || {};
+    var items = (d.items || []).map(function (it) {
+      var qty = Math.max(0, num(it.qty)), rate = Math.max(0, num(it.rate));
+      return { desc: it.desc || '', qty: qty, rate: rate, amount: round2(qty * rate) };
+    });
+    var subtotalRaw = items.reduce(function (s, it) { return s + it.amount; }, 0);
+    var discount = clamp(num(d.discount), 0, subtotalRaw);
+    var taxable = subtotalRaw - discount;
+    var taxRatePct = clamp(num(d.taxRate), 0, 100);
+    var tax = taxable * taxRatePct / 100;
+    return {
+      items: items, subtotal: round2(subtotalRaw), discount: round2(discount), taxable: round2(taxable),
+      taxRatePct: round2(taxRatePct), tax: round2(tax), total: round2(taxable + tax)
+    };
+  }
+
+  // ---- Helpers to keep UI and tests honest ----
+  function effectiveReserveRate(plan, settings) {
+    if (settings && settings.reserveRateOverride !== null && settings.reserveRateOverride !== undefined && settings.reserveRateOverride !== '') {
+      return clamp(num(settings.reserveRateOverride), 0, 100);
+    }
+    return plan ? plan.taxBurdenPct : 0;
+  }
+
+  global.TR = {
+    SE_BASE_FACTOR: SE_BASE_FACTOR, HEALTHY_MARGIN: HEALTHY_MARGIN, QUARTERS: QUARTERS,
+    EXPENSE_CATEGORIES: EXPENSE_CATEGORIES, PROJECT_TYPES: PROJECT_TYPES,
+    round2: round2, num: num, clamp: clamp,
+    parseISO: parseISO, toISO: toISO, addDays: addDays, dayDiff: dayDiff,
+    localTodayISO: localTodayISO, formatDatePretty: formatDatePretty,
+    seTax: seTax, taxesForProfit: taxesForProfit, solveProfit: solveProfit,
+    trueRate: trueRate, quoteBands: quoteBands,
+    projectMetrics: projectMetrics, portfolioSummary: portfolioSummary,
+    invoiceStatus: invoiceStatus, arSummary: arSummary,
+    expenseSummary: expenseSummary, quarterlyTax: quarterlyTax, docTotals: docTotals,
+    effectiveReserveRate: effectiveReserveRate
+  };
+})(typeof window !== 'undefined' ? window : this);
+
+</script>
+<script>
+/* Free Freelance True Hourly Rate Calculator — uses the shared TR engine (engine.js). */
+(function () {
+  'use strict';
+  var DEFAULTS = { takehome: 95000, billable: 26, woff: 6, overhead: 7500, fed: 14, state: 5 };
+  var $ = function (id) { return document.getElementById(id); };
+  function num(v) {
+    var n = parseFloat(String(v === null || v === undefined ? '' : v).replace(/[^0-9.\-]/g, ''));
+    return isFinite(n) ? n : 0;
+  }
+  function fmtNum(n, d) {
+    var v = Number(n) || 0, neg = v < 0, fixed = Math.abs(v).toFixed(d === undefined ? 0 : d);
+    var parts = fixed.split('.');
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (neg ? '-' : '') + parts[0] + (parts.length > 1 ? '.' + parts[1] : '');
+  }
+  function money(n, d) { var v = Number(n) || 0; return (v < 0 ? '-' : '') + '$' + fmtNum(Math.abs(v), d === undefined ? 0 : d); }
+
+  function calc() {
+    var takehome = Math.max(0, num($('fc-takehome').value));
+    var billable = num($('fc-billable').value);
+    var woff = Math.min(51, Math.max(0, num($('fc-woff').value)));
+    var overhead = Math.max(0, num($('fc-overhead').value));
+    var fed = Math.min(60, Math.max(0, num($('fc-fed').value)));
+    var state = Math.min(30, Math.max(0, num($('fc-state').value)));
+    if (billable <= 0) { $('fc-warn').style.display = 'block'; return; }
+    $('fc-warn').style.display = 'none';
+    var p = TR.trueRate({
+      targetTakeHome: takehome, billableHoursPerWeek: billable, nonBillableHoursPerWeek: 0,
+      vacationWeeks: woff, sickWeeks: 0, hoursPerDay: 8, fedRate: fed, stateRate: state,
+      ssWageBase: 176100, addlThreshold: 200000, targetMultiplier: 1.2, anchorMultiplier: 1.5,
+      overhead: { other: overhead }
+    });
+    $('out-rate').textContent = money(p.minHourly, 2);
+    $('out-sub').textContent = 'To keep ' + money(takehome) + ' after tax, you must invoice ' + money(p.revenueNeeded) + ' a year across ' + fmtNum(p.annualBillableHours) + ' billable hours.';
+    $('out-day').textContent = money(p.minDayRate);
+    $('out-target').textContent = money(p.targetHourly, 2);
+    $('out-goal').textContent = money(p.revenueNeeded);
+    $('out-takehome').textContent = money(p.takeHomeAfterTax);
+    $('out-se').textContent = money(p.seTax);
+    $('out-fed').textContent = money(p.fedTax);
+    $('out-state').textContent = money(p.stateTax);
+    $('out-overhead').textContent = money(p.overheadTotal);
+    $('out-total').textContent = money(p.revenueNeeded);
+    $('out-formula').textContent = money(p.revenueNeeded) + ' ÷ ' + fmtNum(p.annualBillableHours) + ' billable hours (' + fmtNum(billable) + ' hrs/week × ' + fmtNum(p.weeksWorked) + ' weeks) = ' + money(p.minHourly, 2) + '/hr';
+    $('out-band-floor').textContent = money(p.minHourly, 2) + '/hr';
+    $('out-band-floor-day').textContent = money(p.minDayRate) + ' / day';
+    $('out-band-target').textContent = money(p.targetHourly, 2) + '/hr';
+    $('out-band-target-day').textContent = money(p.targetDayRate) + ' / day';
+    $('out-band-anchor').textContent = money(p.anchorHourly, 2) + '/hr';
+    $('out-band-anchor-day').textContent = money(p.anchorDayRate) + ' / day';
+  }
+
+  function reset() {
+    $('fc-takehome').value = DEFAULTS.takehome; $('fc-billable').value = DEFAULTS.billable;
+    $('fc-woff').value = DEFAULTS.woff; $('fc-overhead').value = DEFAULTS.overhead;
+    $('fc-fed').value = DEFAULTS.fed; $('fc-state').value = DEFAULTS.state;
+    calc();
+  }
+
+  ['fc-takehome', 'fc-billable', 'fc-woff', 'fc-overhead', 'fc-fed', 'fc-state'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  $('fc-reset').addEventListener('click', reset);
+  calc();
+  window.__freeCalc = { calc: calc, reset: reset };
+})();
+
+</script>
+</body>
+</html>
