@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRA Article 14 Reporting Clock — 24h / 72h / 14-day / 1-month deadlines (free)</title>
+<meta name="description" content="Free Article 14 reporting clock for the EU Cyber Resilience Act (Regulation (EU) 2024/2847): enter when you became aware of an actively exploited vulnerability or severe incident and get the 24-hour early warning, 72-hour notification and final report deadlines (14 days after a fix, or one month after the incident notification) in UTC or KST.">
+<meta name="keywords" content="CRA reporting 24 hours 72 hours, CRA article 14 notification, ENISA single reporting platform, actively exploited vulnerability reporting, cyber resilience act incident reporting, CRA early warning deadline">
+<meta name="robots" content="index, follow">
+<meta name="author" content="LedgerCraft Studio">
+<meta name="theme-color" content="#0f172a">
+<!-- Free tool page · LedgerCraft Studio · deployed at https://gwakminsun.github.io/ledgercraft-tools/cra-report-clock/ (GitHub Pages). -->
+<link rel="canonical" href="https://gwakminsun.github.io/ledgercraft-tools/cra-report-clock/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LedgerCraft Studio">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="CRA Article 14 Reporting Clock — 24h / 72h / 14 days / 1 month (free)">
+<meta property="og:description" content="Enter when you became aware: the clock gives the 24-hour early warning, 72-hour notification and final report deadlines under Article 14 of the EU Cyber Resilience Act.">
+<meta property="og:url" content="https://gwakminsun.github.io/ledgercraft-tools/cra-report-clock/">
+<meta property="og:image" content="https://gwakminsun.github.io/ledgercraft-tools/cra-report-clock/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CRA Article 14 Reporting Clock — free tool by LedgerCraft Studio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CRA Article 14 Reporting Clock — free">
+<meta name="twitter:description" content="24h early warning · 72h notification · 14 days after a fix · 1 month after an incident notification. Enter when you became aware.">
+<meta name="twitter:image" content="https://gwakminsun.github.io/ledgercraft-tools/cra-report-clock/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Cpath d='M18 32l10 10 18-20' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://gwakminsun.github.io/ledgercraft-tools/#studio",
+      "name": "LedgerCraft Studio",
+      "url": "https://gwakminsun.github.io/ledgercraft-tools/",
+      "description": "Independent studio making private, offline-first tools and guides for freelancers, small businesses and agencies."
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://gwakminsun.github.io/ledgercraft-tools/cra-report-clock/#app",
+      "name": "CRA Article 14 Reporting Clock",
+      "url": "https://gwakminsun.github.io/ledgercraft-tools/cra-report-clock/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any modern web browser",
+      "browserRequirements": "Requires JavaScript (runs locally in the browser; no account or network required after load)",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://gwakminsun.github.io/ledgercraft-tools/#studio" },
+      "description": "Free Article 14 reporting clock for the EU Cyber Resilience Act (Regulation (EU) 2024/2847). Enter the moment you became aware of an actively exploited vulnerability or a severe incident and get the 24-hour early warning, 72-hour notification and final report deadlines — 14 days after a corrective or mitigating measure is available for a vulnerability, one month after the incident notification for a severe incident — in UTC or KST.",
+      "featureList": [
+        "24-hour early warning deadline (Art 14(2)(a), 14(4)(a))",
+        "72-hour notification deadline (Art 14(2)(b), 14(4)(b))",
+        "Final report: 14 days after a fix or mitigation (vulnerability) or one month after the notification (severe incident)",
+        "UTC and KST (UTC+9) time zones with month-end and leap-year calendar arithmetic",
+        "Required-content checklists for each stage"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Free tools", "item": "https://gwakminsun.github.io/ledgercraft-tools/" },
+        { "@type": "ListItem", "position": 2, "name": "CRA Article 14 Reporting Clock", "item": "https://gwakminsun.github.io/ledgercraft-tools/cra-report-clock/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What triggers Article 14 reporting under the Cyber Resilience Act?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A manufacturer must notify any actively exploited vulnerability contained in the product with digital elements (Article 14(1)) and any severe incident having an impact on the security of the product (Article 14(3)). A severe incident is one that negatively affects or is capable of negatively affecting the availability, authenticity, integrity or confidentiality of sensitive or important data or functions, or has led or is capable of leading to the introduction or execution of malicious code (Article 14(5))." }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the Article 14 deadlines?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Early warning within 24 hours of becoming aware, notification within 72 hours of becoming aware, and a final report: for an actively exploited vulnerability, no later than 14 days after a corrective or mitigating measure is available (Article 14(2)(c)); for a severe incident, within one month after the submission of the incident notification (Article 14(4)(c))." }
+        },
+        {
+          "@type": "Question",
+          "name": "Who receives the notification?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Notifications are submitted through the ENISA single reporting platform (SRP) to the CSIRT designated as coordinator of the Member State where the manufacturer has its main establishment in the Union, and are simultaneously accessible to ENISA (Article 14(7)). Without an EU establishment, the Article 14(7) fallback order applies: authorised representative, then importer, then distributor, then the Member State with the highest number of users." }
+        },
+        {
+          "@type": "Question",
+          "name": "How is one month calculated for a severe incident?",
+          "acceptedAnswer": { "@type": "Answer", "text": "One calendar month after the incident notification: 31 January plus one month is 28 February (29 February in a leap year); 31 March plus one month is 30 April. The clock runs from the submission of the incident notification, or from the statutory 72-hour due date if no submission date is recorded." }
+        },
+        {
+          "@type": "Question",
+          "name": "Are micro or small enterprises exempt from Article 14?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The reporting duty applies. Micro and small enterprises are exempt from administrative fines for missing the 24-hour early-warning deadline (Article 64(10)(a)), but the 72-hour notification and final report obligations are unchanged." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this clock file the notification for me?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. It calculates deadlines and lists the required content. It does not connect to the ENISA single reporting platform, does not submit anything and does not decide whether a notification is required. The manufacturer submits the notification and remains responsible for it." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#f5f7fb; --surface:#ffffff; --ink:#0f172a; --ink2:#334155; --muted:#475569;
+  --line:#d5d9e2; --line-strong:#64748b; --accent:#1d4ed8; --accent-dark:#1e3a8a; --accent-soft:#e8eeff;
+  --good:#0f6b45; --good-bg:#e3f5ec; --warn:#8a4b08; --warn-bg:#fdf1dc; --bad:#b42318; --bad-bg:#fde8e6;
+  --info:#075985; --info-bg:#e0f2fe;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.6}
+h1,h2,h3{line-height:1.22;margin:0 0 .45em}
+p{margin:0 0 .8em}
+a{color:var(--accent);text-underline-offset:2px}
+a:hover{color:var(--accent-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--accent);color:#fff;padding:10px 16px;border-radius:0 0 8px 8px;font-weight:700;text-decoration:none}
+.skip:focus{top:0}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+header.top{background:#0f172a;color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-height:62px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700}
+.brand .mark{width:34px;height:34px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;flex:0 0 34px}
+.brand small{display:block;color:#cbd5e1;font-weight:400;font-size:12px}
+.top nav a{color:#dbeafe;font-weight:600;text-decoration:none;padding:8px 10px;display:inline-block}
+.top nav a:hover{text-decoration:underline}
+main{padding:26px 0 44px}
+.hero{padding:18px 0 6px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin:0 0 8px}
+h1{font-size:36px;letter-spacing:-.02em;max-width:24ch}
+.lead{font-size:18px;color:var(--ink2);max-width:72ch}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent-dark);border:1px solid #c7d2fe;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+.grid{display:grid;gap:18px;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:start;margin-top:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 2px rgba(15,23,42,.05),0 10px 28px rgba(15,23,42,.06);padding:20px 22px}
+.card h2{font-size:20px}
+.card h3{font-size:16px}
+fieldset{border:0;padding:0;margin:0 0 16px}
+legend{font-weight:700;font-size:15px;padding:0;margin-bottom:6px}
+.q-help{display:block;font-weight:400;font-size:13px;color:var(--muted);margin:-2px 0 8px}
+.choices{display:flex;gap:10px;flex-wrap:wrap}
+.choice{display:flex;gap:8px;align-items:center;border:1.5px solid var(--line-strong);border-radius:10px;padding:10px 14px;min-height:46px;cursor:pointer;font-weight:600;background:#fff;flex:1 1 140px}
+.choice input{width:22px;height:22px;min-height:0;margin:0;accent-color:var(--accent)}
+.choice:has(input:checked){background:var(--accent-soft);border-color:var(--accent)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+label.lbl{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
+input[type="datetime-local"],select{width:100%;font:inherit;color:var(--ink);border:1.5px solid var(--line-strong);border-radius:8px;padding:9px 11px;min-height:46px;background:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 18px;border-radius:10px;border:1px solid var(--accent);background:var(--accent);color:#fff;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--accent-dark);color:#fff}
+.btn.secondary{background:#fff;color:var(--ink);border-color:var(--line-strong)}
+.btn.secondary:hover{background:#f1f5f9;color:var(--ink)}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.result{border-radius:12px;padding:14px 16px;border:1px solid var(--line);background:var(--bg)}
+.result .tag{display:inline-block;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:800;margin-bottom:8px;background:#334155;color:#fff}
+.result.live{border-color:#f5c26b;background:var(--warn-bg)}
+.result.live .tag{background:#7a2e0e}
+.timeline{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+.timeline li{border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:10px;padding:10px 12px;background:#fff}
+.timeline li.overdue{border-left-color:var(--bad);background:var(--bad-bg)}
+.timeline li.upcoming{border-left-color:var(--accent)}
+.timeline li.start{border-left-color:#334155}
+.timeline .tl-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.timeline .tl-when{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:700;font-size:14px}
+.timeline .tl-sub{font-size:13px;color:var(--muted)}
+.chip{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;white-space:nowrap}
+.chip.over{background:#fee4e2;color:#912018}
+.chip.due{background:#e0f2fe;color:#075985}
+.chip.pending{background:#e5e7eb;color:#1f2937}
+.checklists{margin-top:10px}
+.checklists details{border:1px solid var(--line);border-radius:10px;background:#fff;padding:10px 14px;margin-bottom:8px}
+.checklists summary{cursor:pointer;font-weight:700;min-height:30px;display:flex;align-items:center}
+.checklists ul{margin:6px 0 0;padding-left:20px;font-size:14px}
+.callout{border-radius:10px;padding:10px 14px;font-size:14px;margin:12px 0 0}
+.callout.warn{background:var(--warn-bg);color:#6b3706;border:1px solid #f5c26b}
+.callout.info{background:var(--info-bg);color:#0c4a6e;border:1px solid #7dd3fc}
+.note{font-size:13px;color:var(--muted);margin:12px 0 0}
+.cta{margin-top:18px;border:1px solid #c7d2fe;background:linear-gradient(135deg,#f8faff,#eef3ff);border-radius:12px;padding:16px 18px}
+.cta h3{margin-bottom:4px}
+.cta p{font-size:14px;color:var(--ink2);margin-bottom:10px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 0}
+.fact{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.fact strong{display:block;font-size:20px;color:var(--accent-dark);line-height:1.15;margin-bottom:4px}
+.fact span{font-size:13px;color:var(--muted)}
+section.sec{margin-top:34px}
+section.sec h2{font-size:24px}
+.prose{max-width:76ch;color:var(--ink2)}
+.faq details{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px 16px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700;min-height:30px;display:flex;align-items:center}
+.faq details[open] summary{margin-bottom:6px}
+.related{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+.related a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--line-strong);border-radius:10px;background:#fff;font-weight:600;text-decoration:none}
+footer{margin-top:40px;background:#fff;border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:13.5px}
+footer a{color:var(--accent);display:inline-block;min-height:26px;padding:2px 0}
+.foot-links{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px}
+@media (max-width:900px){
+  .grid{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  h1{font-size:30px}
+}
+@media (max-width:520px){
+  .row{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .wrap{padding:0 14px}
+  h1{font-size:27px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <span class="mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span>LedgerCraft Studio<small>Free CRA Article 14 reporting clock</small></span>
+    </a>
+    <nav aria-label="Free tools">
+      <a href="../index.html">All free tools</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+    <div class="hero">
+      <p class="eyebrow">Free tool · EU Cyber Resilience Act · Article 14 reporting</p>
+      <h1>CRA Article 14 Reporting Clock</h1>
+      <p class="lead">Article 14 reporting has applied since <strong>11 September 2026</strong>. Enter the moment you became aware of an <strong>actively exploited vulnerability</strong> or a <strong>severe incident</strong> and get the deadlines: early warning within <strong>24 hours</strong>, notification within <strong>72 hours</strong>, and the final report — <strong>14 days</strong> after a fix or mitigation for a vulnerability, <strong>one month</strong> after the incident notification for a severe incident.</p>
+      <div class="badges">
+        <span class="badge">No signup</span><span class="badge">No tracking</span><span class="badge">Runs in your browser</span><span class="badge">Calculates only — does not file</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <section class="card" aria-labelledby="form-title">
+        <h2 id="form-title">Enter the event</h2>
+        <form id="clock-form" novalidate autocomplete="off">
+          <fieldset>
+            <legend>1 · What kind of event is it?</legend>
+            <div class="choices" role="radiogroup" aria-label="Event type">
+              <label class="choice"><input type="radio" name="kind" value="vuln" checked> Actively exploited vulnerability</label>
+              <label class="choice"><input type="radio" name="kind" value="incident"> Severe incident</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>2 · When did you become aware?</legend>
+            <span class="q-help" id="aware-help">The clock starts on awareness — not when the fix is ready. Enter local time in the time zone you choose below.</span>
+            <div class="row">
+              <div>
+                <label class="lbl" for="aware">Aware at (date and time)</label>
+                <input type="datetime-local" id="aware" aria-describedby="aware-help">
+              </div>
+              <div>
+                <label class="lbl" for="tz">Time zone</label>
+                <select id="tz">
+                  <option value="UTC">UTC</option>
+                  <option value="KST">KST (UTC+9)</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset id="fix-field">
+            <legend>3 · When is a corrective or mitigating measure available? (vulnerability)</legend>
+            <span class="q-help" id="fix-help">The final report is due 14 days after a corrective or mitigating measure is available (Art 14(2)(c)). Leave blank if there is no fix or mitigation yet — the final report is then pending.</span>
+            <label class="lbl" for="fix">Fix / mitigation available at</label>
+            <input type="datetime-local" id="fix" aria-describedby="fix-help">
+          </fieldset>
+
+          <fieldset id="notify-field" hidden>
+            <legend>3 · When was the incident notification submitted? (severe incident)</legend>
+            <span class="q-help" id="notify-help">The final report is due one month after the submission of the incident notification (Art 14(4)(c)). Leave blank to use the statutory 72-hour due date as the anchor.</span>
+            <label class="lbl" for="notify">Incident notification submitted at</label>
+            <input type="datetime-local" id="notify" aria-describedby="notify-help">
+          </fieldset>
+
+          <div class="btn-row" style="margin-top:12px">
+            <button type="button" class="btn secondary" id="reset-btn">Reset</button>
+          </div>
+        </form>
+        <div class="callout warn"><strong>Micro and small enterprises:</strong> no administrative fine for missing the 24-hour early-warning deadline (Art 64(10)(a)) — the reporting duty itself still applies, as do the 72-hour and final-report obligations.</div>
+        <p class="note">This free clock calculates deadlines and lists the required content. It does not connect to the ENISA single reporting platform (SRP), does not submit anything and does not decide whether a notification is required. The manufacturer submits the notification and remains responsible for it.</p>
+      </section>
+
+      <section class="card" aria-labelledby="result-title" aria-live="polite">
+        <h2 id="result-title">Your deadlines</h2>
+        <div id="result" class="result">
+          <span class="tag" id="result-tag">Waiting for a time</span>
+          <p style="margin:0" id="result-lead">Enter when you became aware. The timeline appears here.</p>
+          <ul class="timeline" id="timeline"></ul>
+        </div>
+        <div class="checklists" id="checklists"></div>
+        <div class="cta">
+          <h3>Ready to go further than the clock?</h3>
+          <p>The <strong>CRA Compliance Dossier Kit</strong> ($99 Solo / $199 Team) keeps a register of events, tracks each stage checklist, drafts the notification text, and links the event to your Annex I dossier, risk register and SBOM — offline, in one browser file.</p>
+          <a id="gumroad-link" class="btn" href="https://minsun5.gumroad.com/l/cra-compliance-dossier-kit" target="_blank" rel="noopener noreferrer" data-cta="gumroad">Get the CRA Compliance Dossier Kit — $99 →</a>
+        </div>
+      </section>
+    </div>
+
+    <div class="facts" aria-label="Article 14 key facts">
+      <div class="fact"><strong>24 hours</strong><span>Early warning after becoming aware</span></div>
+      <div class="fact"><strong>72 hours</strong><span>Notification after becoming aware</span></div>
+      <div class="fact"><strong>14 days</strong><span>Vulnerability final report — after a fix is available</span></div>
+      <div class="fact"><strong>1 month</strong><span>Severe incident final report — after the notification</span></div>
+    </div>
+
+    <section class="sec prose" aria-labelledby="how-title">
+      <h2 id="how-title">How Article 14 works</h2>
+      <p><strong>Two triggers.</strong> A manufacturer must notify any <strong>actively exploited vulnerability</strong> in the product with digital elements (Article 14(1)) and any <strong>severe incident</strong> having an impact on the security of the product (Article 14(3)). An incident is severe where it negatively affects or is capable of negatively affecting the availability, authenticity, integrity or confidentiality of sensitive or important data or functions, or has led or is capable of leading to the introduction or execution of malicious code (Article 14(5)).</p>
+      <p><strong>Who receives it.</strong> Notifications go through the ENISA <strong>single reporting platform (SRP)</strong> — submitted to the CSIRT designated as coordinator of the Member State where the manufacturer has its main establishment in the Union and simultaneously accessible to ENISA (Article 14(7)). Without an EU establishment, the fallback order is: authorised representative, then importer, then distributor, then the Member State with the highest number of users.</p>
+      <p><strong>Also tell users.</strong> After becoming aware, inform impacted users — and where appropriate all users — of the vulnerability or incident and the measures they can take (Article 14(8)), where appropriate in a structured, machine-readable format.</p>
+      <p><strong>Final report anchors.</strong> For a vulnerability the 14 days run from the date a corrective or mitigating measure is available — not from awareness. For a severe incident the one month runs from the submission of the incident notification; this clock anchors on the recorded submission time, or on the statutory 72-hour due date if none is recorded.</p>
+    </section>
+
+    <section class="sec faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <details><summary>What triggers Article 14 reporting under the Cyber Resilience Act?</summary><p>A manufacturer must notify any actively exploited vulnerability contained in the product (Article 14(1)) and any severe incident having an impact on the security of the product (Article 14(3)). A severe incident is one that meets Article 14(5)(a) or (b).</p></details>
+      <details><summary>What are the Article 14 deadlines?</summary><p>Early warning within 24 hours of becoming aware, notification within 72 hours, and a final report: 14 days after a corrective or mitigating measure is available for a vulnerability (Article 14(2)(c)); within one month after the submission of the incident notification for a severe incident (Article 14(4)(c)).</p></details>
+      <details><summary>Who receives the notification?</summary><p>Through the ENISA single reporting platform (SRP) to the CSIRT designated as coordinator of the Member State of the main establishment, simultaneously accessible to ENISA (Article 14(7)); without an EU establishment the Article 14(7) fallback order applies.</p></details>
+      <details><summary>How is one month calculated for a severe incident?</summary><p>One calendar month after the notification: 31 January plus one month is 28 February (29 February in a leap year); 31 March plus one month is 30 April.</p></details>
+      <details><summary>Are micro or small enterprises exempt from Article 14?</summary><p>No. They are exempt from administrative fines for missing the 24-hour early-warning deadline (Article 64(10)(a)) — the reporting duty remains, and the 72-hour and final-report obligations are unchanged.</p></details>
+      <details><summary>Does this clock file the notification for me?</summary><p>No. It calculates deadlines and lists the required content. It does not connect to the SRP, does not submit anything and does not decide whether a notification is required.</p></details>
+    </section>
+
+    <section class="sec">
+      <div class="related">
+        <a href="../cra-scope/">Free: CRA Scope &amp; Class Checker →</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="../index.html">LedgerCraft Studio — free tools</a>
+      <a href="../cra-scope/">CRA Scope &amp; Class Checker</a>
+    </div>
+    <p><strong>Legal notice.</strong> This free reporting clock is a practical calculation aid for internal use. It is not legal advice, not a conformity assessment and not a certificate, does not guarantee compliance, and does not file any notification with ENISA, a CSIRT or any authority. Verify against Regulation (EU) 2024/2847 on EUR-Lex and Commission guidance (C/2026/6013); sources checked 2026-12-23.</p>
+    <p>LedgerCraft Studio · Free CRA Article 14 Reporting Clock · no signup, no tracking, runs in your browser.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var HOUR = 3600000, DAY = 24 * HOUR, KST_OFFSET = 9 * HOUR;
+  function $(id) { return document.getElementById(id); }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]; }); }
+
+  function parseLocalToUtc(localStr, tz) {
+    if (!localStr) return null;
+    var m = String(localStr).match(/^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})/);
+    if (!m) return null;
+    var ms = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], 0, 0);
+    if (tz === 'KST') ms -= KST_OFFSET;
+    return ms;
+  }
+  function fmtInTz(ms, tz) {
+    if (ms == null) return '—';
+    var off = tz === 'KST' ? KST_OFFSET : 0;
+    var d = new Date(ms + off);
+    return d.getUTCFullYear() + '-' + pad(d.getUTCMonth() + 1) + '-' + pad(d.getUTCDate()) + ' ' + pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes()) + ' ' + (tz === 'KST' ? 'KST' : 'UTC');
+  }
+  function addMonthsUtc(ms, months) {
+    var d = new Date(ms);
+    var y = d.getUTCFullYear(), mo = d.getUTCMonth(), day = d.getUTCDate();
+    var hh = d.getUTCHours(), mi = d.getUTCMinutes(), ss = d.getUTCSeconds(), mss = d.getUTCMilliseconds();
+    var total = mo + months;
+    var ty = y + Math.floor(total / 12);
+    var tm = ((total % 12) + 12) % 12;
+    var last = new Date(Date.UTC(ty, tm + 1, 0)).getUTCDate();
+    return Date.UTC(ty, tm, Math.min(day, last), hh, mi, ss, mss);
+  }
+  function computeClock(ev) {
+    ev = ev || {};
+    var tz = ev.timezone === 'KST' ? 'KST' : 'UTC';
+    var aware = parseLocalToUtc(ev.awareAt, tz);
+    var res = { tz: tz, aware: aware, early: null, notify: null, final: null, finalBasis: 'pending', finalPending: false, valid: aware != null };
+    if (aware == null) return res;
+    res.early = aware + 24 * HOUR;
+    res.notify = aware + 72 * HOUR;
+    if (ev.kind === 'incident') {
+      var anchor = ev.notificationAt ? parseLocalToUtc(ev.notificationAt, tz) : res.notify;
+      res.final = addMonthsUtc(anchor, 1);
+      res.finalBasis = ev.notificationAt ? 'notified' : 'due72';
+    } else {
+      if (ev.fixAvailableAt) { res.final = parseLocalToUtc(ev.fixAvailableAt, tz) + 14 * DAY; res.finalBasis = 'fix'; }
+      else { res.finalPending = true; res.finalBasis = 'pending'; }
+    }
+    var now = ev.now != null ? ev.now : Date.now();
+    res.now = now;
+    res.text = {
+      aware: fmtInTz(res.aware, tz), early: fmtInTz(res.early, tz), notify: fmtInTz(res.notify, tz),
+      final: res.final == null ? 'pending — no corrective or mitigating measure yet' : fmtInTz(res.final, tz)
+    };
+    res.status = {
+      early: res.early < now ? 'overdue' : 'upcoming',
+      notify: res.notify < now ? 'overdue' : 'upcoming',
+      final: res.final == null ? 'pending' : (res.final < now ? 'overdue' : 'upcoming')
+    };
+    return res;
+  }
+  function relative(ms, now) {
+    if (ms == null) return '';
+    var diff = ms - now;
+    var abs = Math.abs(diff), h = Math.floor(abs / HOUR), m = Math.floor((abs % HOUR) / 60000);
+    var txt = h >= 24 ? (Math.floor(h / 24) + 'd ' + (h % 24) + 'h') : (h + 'h ' + m + 'm');
+    return diff < 0 ? ('overdue by ' + txt) : ('due in ' + txt);
+  }
+
+  var CHECKLISTS = {
+    vuln: [
+      ['Early warning — within 24 hours (Art 14(2)(a))', ['Submitted via the ENISA SRP — simultaneously to the coordinating CSIRT and ENISA (Art 14(1))', 'Product and affected versions', 'Statement that an actively exploited vulnerability has been identified', 'Where applicable, Member States where the product has been made available', 'Submitted without undue delay and in any event within 24 hours of becoming aware']],
+      ['Vulnerability notification — within 72 hours (Art 14(2)(b))', ['General information about the product concerned', 'General nature of the exploit and of the vulnerability', 'Corrective or mitigating measures taken', 'Corrective or mitigating measures that users can take', 'Where applicable, how sensitive the manufacturer considers the information to be']],
+      ['Final report — within 14 days after a corrective or mitigating measure is available (Art 14(2)(c))', ['Description of the vulnerability, including its severity and impact', 'Where available, information about any malicious actor that exploited or is exploiting it', 'Details about the security update or other corrective measures made available']]
+    ],
+    incident: [
+      ['Early warning — within 24 hours (Art 14(4)(a))', ['Submitted via the ENISA SRP — simultaneously to the coordinating CSIRT and ENISA (Art 14(3))', 'Whether the incident is suspected of being caused by unlawful or malicious acts', 'Where applicable, Member States where the product has been made available', 'Submitted without undue delay and in any event within 24 hours of becoming aware']],
+      ['Incident notification — within 72 hours (Art 14(4)(b))', ['General information about the nature of the incident', 'Initial assessment of the incident', 'Corrective or mitigating measures taken', 'Corrective or mitigating measures that users can take', 'Where applicable, how sensitive the manufacturer considers the information to be']],
+      ['Final report — within one month after the incident notification (Art 14(4)(c))', ['Detailed description of the incident, including its severity and impact', 'Type of threat or root cause likely to have triggered the incident', 'Applied and ongoing mitigation measures']]
+    ]
+  };
+
+  function readEvent() {
+    var kind = document.querySelector('input[name="kind"]:checked');
+    return {
+      kind: kind ? kind.value : 'vuln',
+      awareAt: $('aware').value,
+      timezone: $('tz').value,
+      fixAvailableAt: $('fix').value,
+      notificationAt: $('notify').value
+    };
+  }
+  function syncFields() {
+    var kind = readEvent().kind;
+    $('fix-field').hidden = kind !== 'vuln';
+    $('notify-field').hidden = kind !== 'incident';
+  }
+  function renderChecklists(kind) {
+    var items = CHECKLISTS[kind] || CHECKLISTS.vuln;
+    $('checklists').innerHTML = '<h2 style="font-size:18px;margin:6px 0 4px">What each stage must contain</h2>' +
+      items.map(function (it) {
+        return '<details><summary>' + esc(it[0]) + '</summary><ul>' + it[1].map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></details>';
+      }).join('');
+  }
+  function render() {
+    syncFields();
+    var ev = readEvent();
+    var res = computeClock(ev);
+    var now = Date.now();
+    renderChecklists(ev.kind);
+    var tag = $('result-tag'), lead = $('result-lead'), tl = $('timeline'), box = $('result');
+    if (!res.valid) {
+      box.className = 'result';
+      tag.textContent = 'Waiting for a time';
+      lead.textContent = 'Enter when you became aware. The timeline appears here.';
+      tl.innerHTML = '';
+      return res;
+    }
+    box.className = 'result live';
+    tag.textContent = ev.kind === 'incident' ? 'Severe incident — Article 14 clock' : 'Actively exploited vulnerability — Article 14 clock';
+    lead.textContent = 'Awareness recorded at ' + res.text.aware + '. All deadlines below are in ' + res.tz + '.';
+    var steps = [
+      { label: 'Became aware (the clock starts)', at: res.aware, sub: 'Record the source and time of awareness.', cls: 'start', badge: '' },
+      { label: 'Early warning — 24 hours', at: res.early, sub: ev.kind === 'incident' ? 'Art 14(4)(a) — includes whether the incident is suspected of being caused by unlawful or malicious acts.' : 'Art 14(2)(a) — includes the Member States where the product has been made available.', cls: res.status.early },
+      { label: 'Notification — 72 hours', at: res.notify, sub: ev.kind === 'incident' ? 'Art 14(4)(b) — nature of the incident, initial assessment, measures.' : 'Art 14(2)(b) — general nature of the exploit and the vulnerability, measures taken and measures users can take.', cls: res.status.notify },
+      { label: ev.kind === 'incident' ? 'Final report — 1 month after the incident notification' : 'Final report — 14 days after a fix or mitigation is available', at: res.final, sub: ev.kind === 'incident' ? 'Art 14(4)(c) — detailed description, root cause, applied and ongoing mitigation.' : 'Art 14(2)(c) — description and severity, malicious actor where available, details of the security update.', cls: res.status.final }
+    ];
+    tl.innerHTML = steps.map(function (s) {
+      var when = s.at == null ? 'pending — no corrective or mitigating measure recorded yet' : fmtInTz(s.at, res.tz);
+      var badge = '';
+      if (s.at != null && s.label.indexOf('Became aware') !== 0) {
+        var od = s.cls === 'overdue';
+        badge = '<span class="chip ' + (od ? 'over' : 'due') + '">' + esc(relative(s.at, now)) + '</span>';
+      } else if (s.at == null) {
+        badge = '<span class="chip pending">pending</span>';
+      }
+      return '<li class="' + (s.cls === 'overdue' ? 'overdue' : (s.cls === 'upcoming' ? 'upcoming' : 'start')) + '">' +
+        '<div class="tl-top"><strong>' + esc(s.label) + '</strong><span class="tl-when">' + esc(when) + '</span>' + badge + '</div>' +
+        '<div class="tl-sub">' + esc(s.sub) + '</div></li>';
+    }).join('');
+    return res;
+  }
+
+  function reset() {
+    document.querySelector('input[name="kind"][value="vuln"]').checked = true;
+    $('aware').value = '';
+    $('tz').value = 'UTC';
+    $('fix').value = '';
+    $('notify').value = '';
+    render();
+  }
+
+  $('clock-form').addEventListener('change', render);
+  $('clock-form').addEventListener('input', render);
+  $('reset-btn').addEventListener('click', reset);
+
+  (function () {
+    try {
+      var q = new URLSearchParams(window.location.search);
+      if (q.get('kind') === 'incident') document.querySelector('input[name="kind"][value="incident"]').checked = true;
+      if (q.get('aware')) $('aware').value = q.get('aware');
+      if (q.get('tz') === 'KST') $('tz').value = 'KST';
+      if (q.get('fix')) $('fix').value = q.get('fix');
+      if (q.get('notify')) $('notify').value = q.get('notify');
+    } catch (e) {}
+  })();
+
+  render();
+  window.__craClock = { compute: computeClock, parseLocalToUtc: parseLocalToUtc, fmtInTz: fmtInTz, addMonthsUtc: addMonthsUtc, render: render, reset: reset };
+})();
+</script>
+</body>
+</html>
